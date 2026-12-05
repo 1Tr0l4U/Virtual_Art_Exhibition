@@ -137,6 +137,11 @@ label.field>span{display:block;font-size:11px;text-transform:uppercase;letter-sp
 #side .side-body{flex:1;padding:12px 16px 16px}
 #side .side-foot{padding:12px 16px calc(12px + var(--safe-b));border-top:1px solid var(--line)}
 body.side-open #actions,body.side-open #mapwrap{right:calc(min(380px,100vw) + 16px)}
+/* with the side panel open the top banner moves to the left of the free area (wrapping if needed) so it never hides under the minimap */
+body.side-open #topbar{left:16px;transform:none;max-width:calc(100vw - min(380px,100vw) - 218px)}
+body.side-open #topbar .banner{flex-wrap:wrap}
+body.side-open #loc{top:calc(16px + var(--safe-t) + var(--toph,0px))}
+body.side-open #toasts{top:auto;bottom:calc(84px + var(--safe-b));left:calc((100vw - min(380px,100vw)) / 2);flex-direction:column-reverse;max-width:calc(100vw - min(380px,100vw) - 120px)}
 .tabs{display:flex;gap:4px;background:rgba(0,0,0,.3);padding:4px;border-radius:12px;margin-top:10px}
 .tabs button{flex:1;border:none;background:none;padding:7px 4px;border-radius:9px;cursor:pointer;font-size:12px;font-weight:600;color:var(--muted)}
 .tabs button.on{background:rgba(255,255,255,.12);color:var(--text)}
@@ -207,6 +212,19 @@ body.side-open #actions,body.side-open #mapwrap{right:calc(min(380px,100vw) + 16
 .viewtabs button{border:none;background:none;border-radius:999px;padding:7px 13px;cursor:pointer;font-weight:600;font-size:12px;color:var(--muted)}
 .viewtabs button.on{background:rgba(255,255,255,.14);color:white}
 @media (max-width:760px){#insp{flex-direction:column}#insp .info{width:100%;max-height:42vh;border-left:none;border-top:1px solid var(--line)}}
+/* phones: smaller minimap, toasts below the HUD, and the side panel becomes a bottom sheet so the 3D view stays visible while building */
+@media (max-width:760px){
+  #minimap{width:118px;height:118px}
+  #toasts{top:calc(146px + var(--safe-t))}
+  #side{top:auto;height:min(54vh,520px);width:100vw;border-radius:18px 18px 0 0;border-width:1px 0 0 0;transform:translateY(105%)}
+  #side.open{transform:none}
+  #side .side-head{padding:10px 14px 8px}
+  #side .side-foot{display:none}
+  body.side-open #mapwrap,body.side-open #actions,body.side-open #loc,body.side-open #music,body.side-open #hint,body.side-open #touch .zonehint{display:none}
+  body.side-open #topbar{left:8px;right:8px;max-width:none}
+  body.side-open #topbar .banner{gap:6px;padding:6px 8px;font-size:12px}
+  body.side-open #toasts{top:calc(var(--toph,0px) + 12px + var(--safe-t));bottom:auto;left:50%;transform:translateX(-50%);flex-direction:column;max-width:94vw}
+}
 
 /* device frames for video playback */
 .device{position:relative;display:flex;align-items:center;justify-content:center}
@@ -437,10 +455,13 @@ function h(tag, attrs, ...kids) {
 function toast(msg, type = '', ms = 3200) {
   const t = h('div', { class: 'toast glass ' + type }, msg);
   $('#toasts').append(t);
-  setTimeout(() => { t.style.transition = 'opacity .4s'; t.style.opacity = '0'; setTimeout(() => t.remove(), 450); }, ms);
+  const hide = () => { if (t.dataset.gone) return; t.dataset.gone = '1'; t.style.transition = 'opacity .35s'; t.style.opacity = '0'; setTimeout(() => t.remove(), 400); };
+  setTimeout(hide, ms); t.dismiss = hide; return t;
 }
 
 const Modals = [];
+// Esc closes the top-most dialog (and nothing else underneath reacts to that key press)
+addEventListener('keydown', e => { if (e.key !== 'Escape' || !Modals.length) return; const top = Modals[Modals.length - 1]; if (!top.closable) return; e.stopImmediatePropagation(); e.preventDefault(); top.close(); }, true);
 /** Generic modal. Returns {el, body, close}. */
 function modal({ title = '', body = null, foot = null, wide = false, full = false, onClose = null, cls = '', closable = true } = {}) {
   UI.releasePointer?.();
@@ -451,7 +472,7 @@ function modal({ title = '', body = null, foot = null, wide = false, full = fals
   let footEl = null; if (foot) { footEl = h('div', { class: 'modal-foot' }); footEl.append(...[foot].flat()); card.append(footEl); }
   const el = h('div', { class: 'modal', onmousedown: e => { if (e.target === el && closable) close(); } }, card);
   document.body.append(el);
-  const rec = { el, card, body: bodyEl, foot: footEl, close, onClose };
+  const rec = { el, card, body: bodyEl, foot: footEl, close, onClose, closable };
   Modals.push(rec);
   function close(result) { if (!el.isConnected) return; el.remove(); const i = Modals.indexOf(rec); if (i >= 0) Modals.splice(i, 1); onClose?.(result); }
   return rec;
@@ -800,6 +821,8 @@ const LIGHT_MOODS = {
   gallery: { name: 'Bright Gallery', k: 1.0, tint: [1, 1, 1] }, warm: { name: 'Warm', k: 0.96, tint: [1, 0.93, 0.82] }, cool: { name: 'Cool Daylight', k: 1.0, tint: [0.92, 0.97, 1.05] },
   dramatic: { name: 'Dramatic', k: 0.56, tint: [1, 0.95, 0.9] }, dark: { name: 'Dark Room', k: 0.33, tint: [0.9, 0.9, 1] }, neon: { name: 'Neon Night', k: 0.42, tint: [0.85, 0.75, 1.1] },
 };
+/** a mood's k is a perceived brightness; vertex colours are linear, so darken a little more than k itself */
+const moodGain = m => Math.pow(m.k, 1.6);
 const CEIL_HEIGHTS = [3.5, 4.5, 6, 8, 12];
 
 /** Interior surface materials: unlit + baked vertex lighting (time-of-day independent). */
@@ -996,7 +1019,7 @@ function buildArchitecture(layoutData) {
   const B = (key, mat, surface) => { if (!buckets.has(key)) buckets.set(key, { mat, gb: new GeoBuilder(), surface }); return buckets.get(key).gb; };
   const ht = id => id === '.' ? 0 : (rooms[id]?.ceil || 4.5);
   const mood = id => LIGHT_MOODS[rooms[id]?.light] || LIGHT_MOODS.gallery;
-  const tint = (id, k) => { const m = mood(id); return [k * m.k * m.tint[0], k * m.k * m.tint[1], k * m.k * m.tint[2]]; };
+  const tint = (id, k) => { const m = mood(id); const g = moodGain(m); return [k * g * m.tint[0], k * g * m.tint[1], k * g * m.tint[2]]; };
   const colliders = [];
   const doorSet = new Set(L.d.doors.map(d => d.join(':')));
   const isDoor = (dir, i, j) => doorSet.has(`${dir}:${i}:${j}`);
@@ -1233,7 +1256,7 @@ function lightPool(w, hh, ctx, strength = 1) { const k = ctx.moodK ?? 1; const o
 /** ceiling-mounted track spot aimed at the art */
 function spotFixture(ctx, targetY = 0, out = 1.3) {
   if (!ctx.ceilY) return null; const cy = ctx.ceilY - ctx.y; if (cy < 0.6) return null;
-  const g = new THREE.Group();
+  const g = new THREE.Group(); g.userData.fixture = true; // hidden in the close-up 3D view
   g.add(box(0.06, 0.03, 0.4, M('blackMetal'), 0, cy - 0.015, out));
   const head = cyl(0.045, 0.06, 0.16, M('blackMetal'), 0, 0, 0, 14); const hp = new THREE.Vector3(0, cy - 0.14, out); head.position.copy(hp);
   const dir = new THREE.Vector3(0, targetY, 0).sub(hp).normalize(); head.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir); g.add(head);
@@ -1519,7 +1542,7 @@ defDisplay('aframe', { name: 'A-Frame Sign', icon: '🔺', desc: 'Sidewalk sandw
 defDisplay('billboard', { name: 'Billboard', icon: '🛣', desc: 'Giant billboard on steel legs with lamps — made for gardens and yards.', group: 'stand', mount: 'floor', w: [5, 2, 12],
   opts: [],
   build(ctx) { const { w, h } = ctx; const legH = 2.6; const cy = legH + h / 2; const g = new THREE.Group();
-    for (const sx of [-0.3, 0.3]) g.add(box(0.22, legH + h, 0.22, M('steel'), sx * w, (legH + h) / 2, -0.1));
+    for (const sx of [-0.3, 0.3]) g.add(box(0.22, legH + h, 0.22, M('steel'), sx * w, (legH + h) / 2, -0.24)); // legs behind the board
     g.add(box(w + 0.2, h + 0.2, 0.12, M('blackMetal'), 0, cy, -0.06)); const art = plane(w, h, ctx.mat(0, { boost: 1.05 }), 0, cy, 0.002); g.add(art); const back = plane(w, h, M('steel'), 0, cy, -0.121); back.rotation.y = Math.PI; g.add(back);
     g.add(box(w, 0.05, 0.6, M('steel'), 0, legH - 0.05, 0.25)); for (let k = 0; k < 3; k++) { const x = (k - 1) * w / 3; g.add(rod([x, cy + h / 2 + 0.1, -0.05], [x, cy + h / 2 + 0.35, 0.55], 0.02, M('blackMetal')), cyl(0.07, 0.05, 0.12, M('blackMetal'), x, cy + h / 2 + 0.33, 0.6), sph(0.04, neonMat('#fff3d0', 2), x, cy + h / 2 + 0.27, 0.6)); }
     g.add(contactShadow(w * 0.8, 1.2)); return { obj: g, art: [art], foot: [w * 0.65, 0.4] }; } });
@@ -1673,7 +1696,9 @@ defDisplay('columnstand', { name: 'Classical Column', cat: 'model', group: 'mode
     const holder = new THREE.Group(); g.add(holder); const p = attachModel(ctx, holder, s * 0.95, h); const sp = ctx.o.spin !== false; return { obj: g, art: [p], foot: [s + 0.12, s + 0.12], update: sp ? (t) => { holder.rotation.y = t * 0.3; } : null }; } });
 defDisplay('levitate', { name: 'Levitation Field', cat: 'model', group: 'models', mount: 'floor', icon: '🛸', desc: 'Your model floats and spins above a glowing anti-gravity disc.', w: [0.8, 0.3, 2.5],
   opts: [OPT.glowColor],
-  build(ctx) { const s = ctx.w; const col = ctx.o.color || '#3fe3ff'; const g = grp(cyl(s * 0.55, s * 0.6, 0.1, M('blackMetal'), 0, 0.05, 0, 40), mesh(new THREE.CircleGeometry(s * 0.5, 40), neonMat(col, 1.4), 0, 0.102, 0)); g.children[1].rotation.x = -Math.PI / 2;
+  build(ctx) { const s = ctx.w; const col = ctx.o.color || '#3fe3ff'; const g = grp(cyl(s * 0.55, s * 0.6, 0.1, M('blackMetal'), 0, 0.05, 0, 40));
+    const glow = mesh(new THREE.CircleGeometry(s * 0.5, 40), additiveMat(glowTex(), col, 0.75), 0, 0.103, 0); glow.rotation.x = -Math.PI / 2; glow.renderOrder = 2;
+    const rim = mesh(new THREE.TorusGeometry(s * 0.48, 0.012, 8, 64), neonMat(col, 2.4), 0, 0.104, 0); rim.rotation.x = Math.PI / 2; g.add(glow, rim);
     const cone = new THREE.Mesh(new THREE.CylinderGeometry(s * 0.5, s * 0.5, 1.4, 32, 1, true), additiveMat(coneTex(), col, 0.22)); cone.rotation.x = Math.PI; cone.position.y = 0.8; g.add(cone);
     const holder = new THREE.Group(); holder.position.y = 0.6; g.add(holder, contactShadow(s * 1.5, s * 1.5)); const p = attachModel(ctx, holder, s * 0.9, 0); return { obj: g, art: [p], foot: [s * 1.1, s * 1.1], update: (t) => { holder.rotation.y = t * 0.5; holder.position.y = 0.6 + Math.sin(t * 1.4) * 0.06; } }; } });
 
@@ -1766,7 +1791,12 @@ function setupComposer() {
 }
 function onResize() {
   const r = W.renderer; r.setPixelRatio(Math.min(devicePixelRatio, { low: 1, medium: 1.25, high: 1.75 }[Settings.get('quality')] || 1.5)); r.setSize(innerWidth, innerHeight);
-  W.camera.aspect = innerWidth / innerHeight; W.camera.updateProjectionMatrix(); if (W.composer) { setupComposer(); }
+  W.camera.aspect = innerWidth / innerHeight; applyViewOffset(); if (W.composer) { setupComposer(); }
+}
+/** On phones the side panel is a bottom sheet: shift the projection so the view direction sits in the middle of the visible part. */
+function applyViewOffset() {
+  const cam = W.camera; if (!cam) return; const side = $('#side'); const sheet = document.body.classList.contains('side-open') && innerWidth <= 760 && side ? side.offsetHeight : 0;
+  if (sheet > 0) cam.setViewOffset(innerWidth, innerHeight, 0, sheet / 2, innerWidth, innerHeight); else cam.clearViewOffset(); cam.updateProjectionMatrix();
 }
 function render() { if (W.composer) W.composer.render(); else W.renderer.render(W.scene, W.camera); }
 
@@ -1867,7 +1897,7 @@ const Assets = {
     if (mo.holo) mat = holoMaterial(mo.holo);
     else if (mo.portal) mat = portalMaterial(mo.portal);
     else { mat = new THREE.MeshBasicMaterial({ map: placeholderTex(), toneMapped: false, side: mo.side === 'double' ? THREE.DoubleSide : THREE.FrontSide, transparent: !!mo.transparent || mo.blending === 'add', opacity: mo.opacity ?? 1 });
-      if (mo.boost) mat.color.setScalar(mo.boost); if (mo.blending === 'add') { mat.blending = THREE.AdditiveBlending; mat.depthWrite = false; } }
+      mat.color.setScalar(mo.boost || 0.94); /* plain prints stay just under the bloom threshold; only boosted displays (lightbox, glass…) glow */ if (mo.blending === 'add') { mat.blending = THREE.AdditiveBlending; mat.depthWrite = false; } }
     if (!path) return mat;
     const k = this.key(path, ref); let e = this.tex.get(k);
     const fresh = !e;
@@ -2464,6 +2494,7 @@ const HUD = {
     const mm = () => $('#mapwrap').classList.toggle('hidden', !Settings.get('minimap')); mm(); Bus.on('settings', k => k === 'minimap' && mm());
     if (IS_TOUCH) $('#hint').textContent = 'Left thumb: walk · drag right side: look · tap art to view';
     Bus.on('auth', () => this.refreshButtons()); this.refreshButtons();
+    const tb = $('#topbar'); new ResizeObserver(() => document.body.style.setProperty('--toph', (tb.childElementCount ? tb.offsetHeight + 10 : 0) + 'px')).observe(tb);
   },
   refreshButtons() {
     $('#b-admin').style.display = Auth.canReview() ? '' : 'none';
@@ -2713,8 +2744,12 @@ const Inspector = {
     const pivot = new THREE.Group(); pivot.add(obj); scene.add(pivot);
     for (const k of collectMats(obj).map(m => m.userData.assetKey).filter(Boolean)) this.keepVideos.add(k);
     // measure the solid parts (ignore glows / light pools)
+    obj.traverse(o => { if (o.userData.fixture) o.visible = false; }); // ceiling spots would float in mid-air here
+    const shown = m => { for (let o = m; o; o = o.parent) if (!o.visible) return false; return true; };
     const bb = new THREE.Box3(); obj.updateMatrixWorld(true);
-    obj.traverse(m => { if (!m.isMesh) return; const mt = Array.isArray(m.material) ? m.material[0] : m.material; if (mt?.blending === THREE.AdditiveBlending || m.userData.isLabel || (mt?.transparent && !mt.depthWrite && !mt.map)) return; if (m.geometry.type === 'CylinderGeometry' && mt?.blending === THREE.AdditiveBlending) return; m.geometry.computeBoundingBox(); bb.union(m.geometry.boundingBox.clone().applyMatrix4(m.matrixWorld)); });
+    obj.traverse(m => { if (!m.isMesh || !shown(m)) return; const mt = Array.isArray(m.material) ? m.material[0] : m.material;
+      if (!mt?.userData?.assetKey && (mt?.blending === THREE.AdditiveBlending || m.userData.isLabel || (mt?.transparent && !mt.depthWrite && !mt.map))) return; // artwork always counts, glows never
+      m.geometry.computeBoundingBox(); bb.union(m.geometry.boundingBox.clone().applyMatrix4(m.matrixWorld)); });
     if (bb.isEmpty()) bb.setFromCenterAndSize(new THREE.Vector3(0, 1, 0), new THREE.Vector3(1, 1, 1));
     if (def.mount === 'ceiling') { bb.max.y = Math.min(bb.max.y, (it.y ?? def.y) + (it.w || 1) * 1.2); }
     const size = bb.getSize(new THREE.Vector3()), center = bb.getCenter(new THREE.Vector3());
@@ -2942,9 +2977,9 @@ const SettingsUI = {
 /* ═══════════════════════════════ SIDE PANEL ═══════════════════════════════ */
 const Side = {
   owner: null,
-  open(owner, head, body, foot) { const s = $('#side'); s.innerHTML = ''; this.owner = owner; s.append(h('div', { class: 'side-head' }, head), h('div', { class: 'side-body scroll' }, body), foot ? h('div', { class: 'side-foot' }, foot) : ''); s.classList.add('open'); document.body.classList.add('side-open'); },
+  open(owner, head, body, foot) { const s = $('#side'); s.innerHTML = ''; this.owner = owner; s.append(h('div', { class: 'side-head' }, head), h('div', { class: 'side-body scroll' }, body), foot ? h('div', { class: 'side-foot' }, foot) : ''); s.classList.add('open'); document.body.classList.add('side-open'); applyViewOffset(); },
   body() { return $('#side .side-body'); },
-  close(owner) { if (owner && this.owner !== owner) return; $('#side').classList.remove('open'); document.body.classList.remove('side-open'); this.owner = null; },
+  close(owner) { if (owner && this.owner !== owner) return; $('#side').classList.remove('open'); document.body.classList.remove('side-open'); this.owner = null; applyViewOffset(); },
 };
 
 /* ═══════════════════════════════ ASSET PROCESSING ═══════════════════════════════ */
@@ -3530,9 +3565,9 @@ const LayoutEditor = {
     cv.addEventListener('pointerdown', e => this.down(e)); cv.addEventListener('pointermove', e => this.move(e)); cv.addEventListener('pointerup', e => this.up(e)); cv.addEventListener('pointerleave', () => { this.hover = null; this.draw(); });
     this.keyh = e => this.key(e); addEventListener('keydown', this.keyh, true); this.ro = new ResizeObserver(() => this.fit()); this.ro.observe(cv.parentElement);
     this.fit(); this.renderRight();
-    if (isNew) toast('Click a layout at the top — or choose “Draw room” / “Sketch” and draw your own.', '', 6000);
+    this.hints = []; if (isNew) this.hints.push(toast('Click a layout at the top — or choose “Draw room” / “Sketch” and draw your own.', '', 6000));
   },
-  close() { if (!this.el) return; this.el.remove(); this.el = null; removeEventListener('keydown', this.keyh, true); this.ro?.disconnect(); },
+  close() { if (!this.el) return; (this.hints || []).forEach(t => t.dismiss()); this.hints = []; this.el.remove(); this.el = null; removeEventListener('keydown', this.keyh, true); this.ro?.disconnect(); },
   apply() {
     this.L.syncRooms(); this.L.cleanupDoors(); if (!this.L.usedIds().size) { toast('Draw at least one room.', 'warn'); return; }
     const reach = this.L.reachable(); if ([...this.L.usedIds()].some(id => !reach.has(id))) { this.L.autoDoors(); toast('Added doors so every room can be reached.', ''); }
@@ -3541,7 +3576,7 @@ const LayoutEditor = {
   setTool(t) { this.tool = t; this.tpl = null; this.toolEls.forEach((b, i) => b.classList.toggle('on', ['select', 'rect', 'sketch', 'brush', 'erase', 'door'][i] === t)); this.tplEls.forEach(x => x.classList.remove('on')); this.draw(); },
   pickTemplate(i) {
     const t = TEMPLATES[i]; this.tplEls.forEach((x, k) => x.classList.toggle('on', k === i)); this.toolEls.forEach(b => b.classList.remove('on'));
-    if (!this.L.usedIds().size) { this.snap(); const rows = rotateCells(t.cells, this.rot); const oi = Math.floor((GRID - rows[0].length) / 2), oj = Math.floor((GRID - rows.length) / 2); this.L.stamp(t, oi, oj, { rotate: this.rot }); this.sel = this.L.roomIds()[0]; this.after(false); this.setTool('select'); toast(`“${t.name}” placed. Add more layouts, sketch extra rooms, or press Build.`, 'ok', 4000); return; }
+    if (!this.L.usedIds().size) { this.snap(); const rows = rotateCells(t.cells, this.rot); const oi = Math.floor((GRID - rows[0].length) / 2), oj = Math.floor((GRID - rows.length) / 2); this.L.stamp(t, oi, oj, { rotate: this.rot }); this.sel = this.L.roomIds()[0]; this.after(false); this.setTool('select'); this.hints.push(toast(`“${t.name}” placed. Add more layouts, sketch extra rooms, or press Build.`, 'ok', 4000)); return; }
     this.tpl = t; this.tool = 'template'; this.draw();
   },
   key(e) {
