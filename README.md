@@ -16,12 +16,17 @@ other one by streets, so you can wander from show to show forever.
 | | Desktop | Phone / tablet |
 |---|---|---|
 | Walk | `W A S D` / arrows, `Shift` to run | left thumb-stick |
-| Look | click once, then move the mouse (or drag) | drag on the right half |
+| Look | move the mouse — the view follows it (`Esc` frees the cursor, click the view to look again; *Settings → Mouse look* switches to click-and-drag) | drag on the right half |
 | View an artwork | click it | tap it |
 | Map | `M` — search artists / exhibitions, click to teleport | 🗺 button |
 | Guided tour of the room you're in | `T` | 🎞 button |
 | Fly over the city | `F` (`Space`/`E` up, `Q`/`C` down) | — |
 | Settings (quality, sky, music…) | `H` | ⚙ button |
+
+**If the screen goes dark for a moment** ("Graphics are restarting…"), the browser had to reset the
+graphics card, usually because it ran out of memory. The museum recovers by itself and lowers the
+quality one step each time (High → Medium → Low → no glow); *Settings → Graphics* shows the
+resolution, anti-aliasing and graphics card in use.
 
 **Close-up viewer.** Clicking any piece opens it flat and full-screen (zoom, pan, arrows to step
 through the room) *or* as a slowly rotating 3D object together with the frame / stand / device it
