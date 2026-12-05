@@ -1,0 +1,113 @@
+{
+ "uid": "demo-sol",
+ "name": "Sol Ferreira",
+ "bio": "Grows images instead of drawing them — reaction-diffusion, flow fields and topography.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "1,-1"
+ ],
+ "assets": [
+  {
+   "id": "sol-01",
+   "path": "assets/demo-sol/sol-01.webp",
+   "kind": "image",
+   "name": "Coral Logic",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-02",
+   "path": "assets/demo-sol/sol-02.webp",
+   "kind": "image",
+   "name": "Mitosis",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-03",
+   "path": "assets/demo-sol/sol-03.webp",
+   "kind": "image",
+   "name": "Wind Study",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-04",
+   "path": "assets/demo-sol/sol-04.webp",
+   "kind": "image",
+   "name": "Night Currents",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-05",
+   "path": "assets/demo-sol/sol-05.webp",
+   "kind": "image",
+   "name": "Lichen",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-06",
+   "path": "assets/demo-sol/sol-06.webp",
+   "kind": "image",
+   "name": "Elevation",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-07",
+   "path": "assets/demo-sol/sol-07.webp",
+   "kind": "image",
+   "name": "Silk Road",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-08",
+   "path": "assets/demo-sol/sol-08.webp",
+   "kind": "image",
+   "name": "Turing Garden",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "sol-loop-rise",
+   "path": "assets/demo-sol/sol-loop-rise.mp4",
+   "kind": "video",
+   "name": "Rise (vertical loop)",
+   "w": 360,
+   "h": 640,
+   "ar": 0.5625,
+   "poster": "assets/demo-sol/sol-loop-rise.poster.webp",
+   "dur": 6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "latent-bloom",
+   "path": "assets/demo-sol/latent-bloom.glb",
+   "kind": "model",
+   "name": "Latent Bloom",
+   "added": "2026-12-05T12:00:00.000Z"
+  }
+ ],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

@@ -1,0 +1,13 @@
+{
+ "uid": "demo-curators",
+ "name": "The Curators",
+ "bio": "The team behind Latent Halls. We hang the open-call group shows.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "-1,1"
+ ],
+ "assets": [],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

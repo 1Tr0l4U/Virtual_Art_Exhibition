@@ -1,0 +1,354 @@
+{
+ "v": 1,
+ "key": "1,0",
+ "owner": "demo-nova",
+ "title": "Liquid Light",
+ "desc": "Eight paintings made of noise — domain-warped fields poured like ink and frozen at the moment they look alive. Hung salon-style in gold, the way the old masters would have wanted.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "...aaaaaaaaaaaa.............",
+   "...aaaaaaaaaaaa.............",
+   "...aaaaaaaaaaaa.............",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaabbbbbb.......",
+   "...aaaaaaaaaaaa.............",
+   "...aaaaaaaaaaaa.............",
+   "...aaaaaaaaaaaa.............",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "The Red Salon",
+    "wall": "red",
+    "floor": "marble",
+    "ceil": 8,
+    "ceiling": "panels",
+    "light": "warm",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "Flow Room",
+    "wall": "black",
+    "floor": "black",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dark",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "e",
+    2,
+    13
+   ],
+   [
+    "e",
+    2,
+    14
+   ],
+   [
+    "e",
+    14,
+    14
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "i5gqbsx3u",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-01.webp",
+   "x": -17.936,
+   "y": 1.95,
+   "z": -11.9,
+   "r": 0,
+   "w": 2.24,
+   "ar": 0.8,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Liquid Dusk",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "liquid dusk, domain-warped fbm noise poured like ink, violet to amber, glossy",
+   "desc": "A sunset that refuses to settle: three layers of warped noise feeding into each other."
+  },
+  {
+   "id": "i8qntbb6h",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-02.webp",
+   "x": -12.672000000000002,
+   "y": 1.6,
+   "z": -11.9,
+   "r": 0,
+   "w": 2.4,
+   "ar": 1.6,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Tidal Memory",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "tidal memory, slow ocean currents of turquoise and navy, marbled, wide format",
+   "desc": "Made by warping the warp twice; the tide lines are just the noise remembering itself."
+  },
+  {
+   "id": "ix8tidbzw",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-03.webp",
+   "x": -7.328000000000002,
+   "y": 1.75,
+   "z": -11.9,
+   "r": 0,
+   "w": 2.4,
+   "ar": 1,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Ember Bloom",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "ember bloom, molten orange petals in a dark field, fluid simulation look"
+  },
+  {
+   "id": "ij7r8fif9",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-04.webp",
+   "x": -2.0640000000000027,
+   "y": 1.95,
+   "z": -11.9,
+   "r": 0,
+   "w": 2.24,
+   "ar": 0.8,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Violet Static",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "violet static, electric purple marbling, high contrast, portrait"
+  },
+  {
+   "id": "iy4agguie",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-05.webp",
+   "x": -16.35,
+   "y": 1.6,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 2.4,
+   "ar": 1.6,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Mint Currents",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "mint currents, pale green and teal flow, calm, horizontal"
+  },
+  {
+   "id": "i8w6jdgur",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-06.webp",
+   "x": -9.500000000000002,
+   "y": 1.75,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 2.4,
+   "ar": 1,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Gilded Fluid",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "gilded fluid, liquid gold leaf on black lacquer, ornamental swirls",
+   "desc": "The only piece in the show that asked to be framed in gold."
+  },
+  {
+   "id": "is7yovvfn",
+   "t": "gilded",
+   "a": "assets/demo-nova/nova-07.webp",
+   "x": -3.1500000000000012,
+   "y": 1.95,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 1.4,
+   "ar": 0.5,
+   "o": {
+    "finish": "gold"
+   },
+   "title": "Candy Cascade",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "candy cascade, pink and cyan waterfall of noise, tall vertical banner"
+  },
+  {
+   "id": "seed000",
+   "t": "walltext",
+   "x": 1.9,
+   "y": 2,
+   "z": -6,
+   "r": -1.5708,
+   "w": 3.4,
+   "o": {
+    "ink": "gold",
+    "size": 1
+   },
+   "title": "Liquid Light",
+   "desc": "Nova Lumen paints with noise. Each canvas starts as random numbers, warped through itself again and again until it flows. Nothing here was painted by hand — and nothing could have been painted by a machine alone.",
+   "ar": 1.6
+  },
+  {
+   "id": "seed001",
+   "t": "rug",
+   "x": -10,
+   "z": 0,
+   "r": 0,
+   "w": 7,
+   "o": {
+    "pattern": "persian",
+    "color": "#5c1a22"
+   }
+  },
+  {
+   "id": "seed002",
+   "t": "bench",
+   "x": -10,
+   "z": -2.2,
+   "r": 0,
+   "w": 2.4,
+   "o": {
+    "finish": "velvet"
+   }
+  },
+  {
+   "id": "seed003",
+   "t": "bench",
+   "x": -10,
+   "z": 2.2,
+   "r": 3.141592653589793,
+   "w": 2.4,
+   "o": {
+    "finish": "velvet"
+   }
+  },
+  {
+   "id": "seed004",
+   "t": "plant",
+   "x": -18,
+   "z": -8,
+   "r": -0.5191,
+   "w": 0.9,
+   "o": {
+    "pot": "pot"
+   }
+  },
+  {
+   "id": "seed005",
+   "t": "plant",
+   "x": -2,
+   "z": -8,
+   "r": -1.2341,
+   "w": 0.9,
+   "o": {
+    "pot": "pot"
+   }
+  },
+  {
+   "id": "seed006",
+   "t": "plant",
+   "x": -18,
+   "z": 8,
+   "r": -2.7234,
+   "w": 0.9,
+   "o": {
+    "pot": "pot"
+   }
+  },
+  {
+   "id": "seed007",
+   "t": "plant",
+   "x": -2,
+   "z": 8,
+   "r": -1.9937,
+   "w": 0.9,
+   "o": {
+    "pot": "pot"
+   }
+  },
+  {
+   "id": "seed008",
+   "t": "cinema",
+   "a": "assets/demo-nova/nova-loop-flow.mp4",
+   "poster": "assets/demo-nova/nova-loop-flow.poster.webp",
+   "ar": 1.7778,
+   "title": "Flow",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "x": 13.9,
+   "z": 0,
+   "r": -1.5708,
+   "y": 2.25,
+   "w": 6,
+   "desc": "The same fluid, set in motion. Seven seconds, looping forever."
+  },
+  {
+   "id": "seed009",
+   "t": "lightbox",
+   "x": 8,
+   "y": 1.8,
+   "z": -5.9,
+   "r": 0,
+   "w": 4.4,
+   "o": {},
+   "a": "assets/demo-nova/nova-08.webp",
+   "ar": 2.5,
+   "title": "Long Horizon",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "long horizon, panoramic dusk gradient, warped stratus bands"
+  },
+  {
+   "id": "seed00a",
+   "t": "bench",
+   "x": 7,
+   "z": 0,
+   "r": 1.5708,
+   "w": 2.2
+  }
+ ],
+ "music": {
+  "mode": "off",
+  "tracks": [],
+  "loop": "all",
+  "volume": 0.8
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-nova/nova-06.webp"
+}

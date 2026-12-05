@@ -1,0 +1,672 @@
+{
+ "v": 1,
+ "key": "-1,1",
+ "owner": "demo-curators",
+ "title": "Open Call: Group Show",
+ "desc": "Work from every artist in Latent Halls, hung in every way we could think of: clotheslines, wires, banners, cubes, holograms, easels — and a billboard outside.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "...........aaaaaa...........",
+   "...........aaaaaa...........",
+   "...........aaaaaa...........",
+   ".....bbbbbbccccccdddddd.....",
+   ".....bbbbbbccccccdddddd.....",
+   ".....bbbbbbccccccdddddd.....",
+   ".....bbbbbbccccccdddddd.....",
+   ".....eeeeeeeeeeeeeeeeee.....",
+   ".....eeeeeeeeeeeeeeeeee.....",
+   ".....ffffffgggggghhhhhh.....",
+   ".....ffffffgggggghhhhhh.....",
+   ".....ffffffgggggghhhhhh.....",
+   ".....ffffffgggggghhhhhh.....",
+   ".....ffffffgggggghhhhhh.....",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "Lobby",
+    "wall": "white",
+    "floor": "marble",
+    "ceil": 8,
+    "ceiling": "skylight",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "Gallery 6",
+    "wall": "lavender",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "c": {
+    "name": "Gallery 5",
+    "wall": "charcoal",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "d": {
+    "name": "Gallery 4",
+    "wall": "terracotta",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "e": {
+    "name": "Corridor",
+    "wall": "warm",
+    "floor": "stone",
+    "ceil": 6,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "f": {
+    "name": "Gallery 3",
+    "wall": "navy",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "g": {
+    "name": "Gallery 2",
+    "wall": "sage",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "h": {
+    "name": "Gallery 1",
+    "wall": "white",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "e",
+    16,
+    18
+   ],
+   [
+    "e",
+    10,
+    18
+   ],
+   [
+    "e",
+    16,
+    11
+   ],
+   [
+    "e",
+    10,
+    11
+   ],
+   [
+    "s",
+    19,
+    15
+   ],
+   [
+    "s",
+    13,
+    15
+   ],
+   [
+    "s",
+    7,
+    15
+   ],
+   [
+    "s",
+    19,
+    13
+   ],
+   [
+    "s",
+    13,
+    13
+   ],
+   [
+    "s",
+    7,
+    13
+   ],
+   [
+    "s",
+    13,
+    9
+   ],
+   [
+    "s",
+    13,
+    6
+   ],
+   [
+    "s",
+    14,
+    6
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "seed01o",
+   "t": "walltext",
+   "x": -5.9,
+   "y": 1.7,
+   "z": -11,
+   "r": 1.5708,
+   "w": 3.2,
+   "o": {
+    "ink": "dark",
+    "size": 1.1
+   },
+   "title": "Open Call",
+   "desc": "Twice a year we invite every artist in the halls to send one work. This wing is the result: a crowded, joyful show of everyone — and every way we know to hang a picture.",
+   "ar": 1.6
+  },
+  {
+   "id": "seed01p",
+   "t": "mural",
+   "x": 5.9,
+   "y": 3.2,
+   "z": -11,
+   "r": -1.5708,
+   "w": 5,
+   "o": {},
+   "a": "assets/demo-nova/nova-08.webp",
+   "ar": 2.5,
+   "title": "Long Horizon",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "long horizon, panoramic dusk gradient, warped stratus bands"
+  },
+  {
+   "id": "seed01q",
+   "t": "plant",
+   "x": -4,
+   "z": -11,
+   "r": 2.3562,
+   "w": 0.9
+  },
+  {
+   "id": "seed01r",
+   "t": "plant",
+   "x": 3,
+   "z": -11,
+   "r": -2.2143,
+   "w": 0.9
+  },
+  {
+   "id": "seed01s",
+   "t": "banner",
+   "x": -12,
+   "z": 2,
+   "r": 3.141592653589793,
+   "w": 1.1,
+   "y": 3.6,
+   "a": "assets/demo-nova/nova-07.webp",
+   "ar": 0.5,
+   "title": "Candy Cascade",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "candy cascade, pink and cyan waterfall of noise, tall vertical banner"
+  },
+  {
+   "id": "seed01t",
+   "t": "banner",
+   "x": -4,
+   "z": 2,
+   "r": 3.141592653589793,
+   "w": 1.1,
+   "y": 3.6,
+   "a": "assets/demo-iris/iris-07.webp",
+   "ar": 0.5,
+   "title": "Scroll of Mist",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "scroll of mist, tall hanging scroll, violet mountains dissolving in fog",
+   "desc": "Meant to be read top to bottom, like a slow breath."
+  },
+  {
+   "id": "seed01u",
+   "t": "banner",
+   "x": 4,
+   "z": 2,
+   "r": 3.141592653589793,
+   "w": 1.1,
+   "y": 3.6,
+   "a": "assets/demo-kai/kai-07.webp",
+   "ar": 0.5,
+   "title": "Vertical Sunset",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "vertical sunset, synthwave sun for a phone screen, tall format"
+  },
+  {
+   "id": "seed01v",
+   "t": "banner",
+   "x": 12,
+   "z": 2,
+   "r": 3.141592653589793,
+   "w": 1.1,
+   "y": 3.6,
+   "a": "assets/demo-nova/nova-07.webp",
+   "ar": 0.5,
+   "title": "Candy Cascade",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "candy cascade, pink and cyan waterfall of noise, tall vertical banner"
+  },
+  {
+   "id": "seed01w",
+   "t": "clothesline",
+   "x": 12,
+   "z": 9,
+   "r": -2.9442,
+   "w": 6.5,
+   "as": [
+    "assets/demo-nova/nova-03.webp",
+    "assets/demo-kai/kai-03.webp",
+    "assets/demo-iris/iris-04.webp",
+    "assets/demo-ozzy/ozzy-02.webp",
+    "assets/demo-sol/sol-05.webp",
+    "assets/demo-nova/nova-06.webp",
+    "assets/demo-kai/kai-06.webp",
+    "assets/demo-ozzy/ozzy-08.webp"
+   ],
+   "ars": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "title": "Washing Day",
+   "desc": "Eight square works from five artists, pegged up to dry.",
+   "o": {
+    "rope": "lights"
+   },
+   "y": 1.75
+  },
+  {
+   "id": "seed01x",
+   "t": "wireposter",
+   "x": -3,
+   "z": 9,
+   "r": 2.7611,
+   "w": 1.1,
+   "a": "assets/demo-ozzy/ozzy-01.webp",
+   "ar": 0.8,
+   "title": "Composition No. 1",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "composition no. 1, bauhaus grammar, primary colours, circles and bars, poster",
+   "desc": "Generated from a 12-rule shape grammar. Rule 7 is \"never two reds touching\".",
+   "y": 1.85
+  },
+  {
+   "id": "seed01y",
+   "t": "wireposter",
+   "x": 0,
+   "z": 9,
+   "r": -2.9442,
+   "w": 1.1,
+   "a": "assets/demo-sol/sol-02.webp",
+   "ar": 0.8,
+   "title": "Mitosis",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "mitosis, reaction-diffusion spots dividing, ember palette, portrait",
+   "y": 1.85
+  },
+  {
+   "id": "seed01z",
+   "t": "wireposter",
+   "x": 3,
+   "z": 9,
+   "r": -2.4669,
+   "w": 1.1,
+   "a": "assets/demo-kai/kai-02.webp",
+   "ar": 0.8,
+   "title": "Signal Decay",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "signal decay, datamoshed violet portrait, scanline tearing, chromatic aberration",
+   "y": 1.85
+  },
+  {
+   "id": "seed020",
+   "t": "hangcube",
+   "x": -15,
+   "z": 9,
+   "r": 2.7611,
+   "w": 1,
+   "as": [
+    "assets/demo-iris/iris-06.webp",
+    "assets/demo-iris/iris-08.webp",
+    "assets/demo-kai/kai-08.webp",
+    "assets/demo-sol/sol-01.webp"
+   ],
+   "ars": [
+    1.6,
+    1,
+    1,
+    1
+   ],
+   "title": "Night Cube",
+   "desc": "Four works, one slowly turning cube.",
+   "y": 2
+  },
+  {
+   "id": "seed021",
+   "t": "glasspanel",
+   "x": -10,
+   "z": 9,
+   "r": -2.6012,
+   "w": 1.5,
+   "a": "assets/demo-sol/sol-03.webp",
+   "ar": 1.6,
+   "title": "Wind Study",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "wind study, ten thousand particles following a flow field, dusk",
+   "y": 1.8
+  },
+  {
+   "id": "seed022",
+   "t": "easel",
+   "x": 9,
+   "z": -4,
+   "r": -1.8925,
+   "w": 0.95,
+   "a": "assets/demo-nova/nova-01.webp",
+   "ar": 0.8,
+   "title": "Liquid Dusk",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "liquid dusk, domain-warped fbm noise poured like ink, violet to amber, glossy",
+   "desc": "A sunset that refuses to settle: three layers of warped noise feeding into each other."
+  },
+  {
+   "id": "seed023",
+   "t": "studioeasel",
+   "x": 12,
+   "z": -4,
+   "r": -1.7359,
+   "w": 0.95,
+   "a": "assets/demo-iris/iris-02.webp",
+   "ar": 0.8,
+   "title": "Petal Weather",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "petal weather, watercolour blooms bleeding on wet paper, dusk palette"
+  },
+  {
+   "id": "seed024",
+   "t": "easel",
+   "x": 15,
+   "z": -4,
+   "r": -1.6815,
+   "w": 0.95,
+   "a": "assets/demo-ozzy/ozzy-04.webp",
+   "ar": 0.8,
+   "title": "Cathedral Cells",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "cathedral cells, voronoi stained glass, gold and ruby, lead lines",
+   "desc": "A cathedral window with no saints — just nearest neighbours."
+  },
+  {
+   "id": "seed025",
+   "t": "hologram",
+   "x": -3,
+   "z": -4,
+   "r": 2.6779,
+   "w": 1.3,
+   "a": "assets/demo-kai/kai-01.webp",
+   "ar": 1.6,
+   "title": "Neon Arrival",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "neon arrival, retro synthwave sun over a wireframe grid, magenta horizon, 1986",
+   "desc": "The first frame of a music video that never existed.",
+   "o": {
+    "color": "#3fe3ff"
+   }
+  },
+  {
+   "id": "seed026",
+   "t": "portal",
+   "x": 2,
+   "z": -4,
+   "r": -2.4981,
+   "w": 2.2,
+   "a": "assets/demo-nova/nova-04.webp",
+   "ar": 0.8,
+   "title": "Violet Static",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "violet static, electric purple marbling, high contrast, portrait",
+   "o": {
+    "color": "#9d7bff"
+   }
+  },
+  {
+   "id": "seed027",
+   "t": "photocube",
+   "x": -15,
+   "z": -4,
+   "r": 1.6815,
+   "w": 0.6,
+   "as": [
+    "assets/demo-ozzy/ozzy-02.webp",
+    "assets/demo-ozzy/ozzy-08.webp",
+    "assets/demo-sol/sol-05.webp",
+    "assets/demo-kai/kai-03.webp"
+   ],
+   "ars": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "title": "Four Squares"
+  },
+  {
+   "id": "seed028",
+   "t": "totem",
+   "x": -10,
+   "z": -4,
+   "r": 1.8158,
+   "w": 0.95,
+   "a": "assets/demo-iris/iris-05.webp",
+   "ar": 0.8,
+   "title": "Ash Valley",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "ash valley, ember-coloured mountains in smoke, portrait"
+  },
+  {
+   "id": "seed029",
+   "t": "polaroid",
+   "x": -13.1,
+   "y": 1.5,
+   "z": -7.9,
+   "r": 0,
+   "w": 0.36,
+   "o": {},
+   "a": "assets/demo-nova/nova-05.webp",
+   "ar": 1.6,
+   "title": "Mint Currents",
+   "tool": "domain-warp shader",
+   "year": "2026",
+   "prompt": "mint currents, pale green and teal flow, calm, horizontal"
+  },
+  {
+   "id": "seed02a",
+   "t": "polaroid",
+   "x": -12.55,
+   "y": 1.72,
+   "z": -7.9,
+   "r": 0,
+   "w": 0.36,
+   "o": {},
+   "a": "assets/demo-kai/kai-05.webp",
+   "ar": 1.6,
+   "title": "Corrupted Sea",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "corrupted sea, glitched seascape, pixel sorting, cyan and black"
+  },
+  {
+   "id": "seed02b",
+   "t": "polaroid",
+   "x": -12,
+   "y": 1.46,
+   "z": -7.9,
+   "r": 0,
+   "w": 0.36,
+   "o": {},
+   "a": "assets/demo-iris/iris-01.webp",
+   "ar": 1.6,
+   "title": "Seven Ridges",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "seven ridges, misty mountain layers at dawn, atmospheric perspective, ink wash",
+   "desc": "Seven noise octaves, seven ridges, one morning."
+  },
+  {
+   "id": "seed02c",
+   "t": "polaroid",
+   "x": -11.45,
+   "y": 1.68,
+   "z": -7.9,
+   "r": 0,
+   "w": 0.36,
+   "o": {},
+   "a": "assets/demo-sol/sol-04.webp",
+   "ar": 0.8,
+   "title": "Night Currents",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "night currents, flow field on near-black, ocean blue threads"
+  },
+  {
+   "id": "seed02d",
+   "t": "polaroid",
+   "x": -10.9,
+   "y": 1.52,
+   "z": -7.9,
+   "r": 0,
+   "w": 0.36,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-06.webp",
+   "ar": 1.6,
+   "title": "Target Practice",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "target practice, concentric rings in candy colours, op-art, wide"
+  },
+  {
+   "id": "seed02e",
+   "t": "billboard",
+   "x": 17,
+   "z": -22,
+   "r": 2.3562,
+   "w": 8,
+   "a": "assets/demo-kai/kai-01.webp",
+   "ar": 1.6,
+   "title": "Open Call — now showing",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "neon arrival, retro synthwave sun over a wireframe grid, magenta horizon, 1986",
+   "desc": "The first frame of a music video that never existed."
+  },
+  {
+   "id": "seed02f",
+   "t": "aframe",
+   "x": 2,
+   "z": -16.5,
+   "r": 3.141592653589793,
+   "w": 0.7,
+   "a": "assets/demo-ozzy/ozzy-01.webp",
+   "ar": 0.8,
+   "title": "Open Call — all welcome",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "composition no. 1, bauhaus grammar, primary colours, circles and bars, poster",
+   "desc": "Generated from a 12-rule shape grammar. Rule 7 is \"never two reds touching\"."
+  },
+  {
+   "id": "seed02g",
+   "t": "sculpture",
+   "x": -21,
+   "z": -21,
+   "r": 0.4,
+   "w": 2,
+   "o": {
+    "form": "knot",
+    "finish": "chrome",
+    "spin": true
+   }
+  }
+ ],
+ "music": {
+  "mode": "off",
+  "tracks": [],
+  "loop": "all",
+  "volume": 0.8
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-kai/kai-03.webp"
+}

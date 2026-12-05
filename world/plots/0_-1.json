@@ -1,0 +1,367 @@
+{
+ "v": 1,
+ "key": "0,-1",
+ "owner": "demo-iris",
+ "title": "Weather of Memory",
+ "desc": "Mountains that never existed, seas at their last light, watercolour weather. A slow walk around a quiet garden — with music.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   ".......aaaaaabbbbbbbb.......",
+   ".......aaaaaabbbbbbbb.......",
+   ".......aaaaaabbbbbbbb.......",
+   ".......aaa........bbb.......",
+   ".......aaa........bbb.......",
+   ".......aaa........bbb.......",
+   ".......ccc........bbb.......",
+   ".......ccc........ddd.......",
+   ".......ccc........ddd.......",
+   ".......ccc........ddd.......",
+   ".......ccc........ddd.......",
+   ".......cccddddddddddd.......",
+   ".......cccddddddddddd.......",
+   ".......cccddddddddddd.......",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "Sea Room",
+    "wall": "navy",
+    "floor": "stone",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "cool",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "Night Wing",
+    "wall": "charcoal",
+    "floor": "carpet",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "c": {
+    "name": "Mist Gallery",
+    "wall": "sage",
+    "floor": "herringbone",
+    "ceil": 6,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "d": {
+    "name": "Morning Hall",
+    "wall": "warm",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "warm",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "e",
+    12,
+    7
+   ],
+   [
+    "e",
+    9,
+    18
+   ],
+   [
+    "s",
+    8,
+    11
+   ],
+   [
+    "s",
+    19,
+    12
+   ],
+   [
+    "s",
+    15,
+    19
+   ],
+   [
+    "s",
+    14,
+    19
+   ],
+   [
+    "e",
+    9,
+    10
+   ],
+   [
+    "s",
+    15,
+    8
+   ],
+   [
+    "e",
+    9,
+    14
+   ],
+   [
+    "s",
+    14,
+    16
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "seed00p",
+   "t": "walltext",
+   "x": 13.9,
+   "y": 1.7,
+   "z": 5,
+   "r": -1.5708,
+   "w": 3,
+   "o": {
+    "ink": "dark",
+    "size": 1
+   },
+   "title": "Weather of Memory",
+   "desc": "Iris Vale grows landscapes from layered noise and lets digital watercolour bleed across them. Walk clockwise around the garden: morning, mist, sea, night.",
+   "ar": 1.6
+  },
+  {
+   "id": "igafx6thm",
+   "t": "oak",
+   "a": "assets/demo-iris/iris-02.webp",
+   "x": 7.08,
+   "y": 1.6,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 1.28,
+   "ar": 0.8,
+   "o": {
+    "mat": "cream"
+   },
+   "title": "Petal Weather",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "petal weather, watercolour blooms bleeding on wet paper, dusk palette"
+  },
+  {
+   "id": "irdpshzui",
+   "t": "oak",
+   "a": "assets/demo-iris/iris-04.webp",
+   "x": 10.86,
+   "y": 1.6,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 1.4,
+   "ar": 1,
+   "o": {
+    "mat": "cream"
+   },
+   "title": "Spring Ghosts",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "spring ghosts, pale green watercolour stains, soft edges, square"
+  },
+  {
+   "id": "seed00q",
+   "t": "scroll",
+   "x": -13.9,
+   "y": 2.7,
+   "z": 4,
+   "r": 1.5708,
+   "w": 1.1,
+   "o": {},
+   "a": "assets/demo-iris/iris-07.webp",
+   "ar": 0.5,
+   "title": "Scroll of Mist",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "scroll of mist, tall hanging scroll, violet mountains dissolving in fog",
+   "desc": "Meant to be read top to bottom, like a slow breath."
+  },
+  {
+   "id": "ijer93oji",
+   "t": "floatframe",
+   "a": "assets/demo-iris/iris-01.webp",
+   "x": -8.1,
+   "y": 1.6,
+   "z": 5,
+   "r": -1.5707963267948966,
+   "w": 2.4,
+   "ar": 1.6,
+   "o": {
+    "finish": "oak"
+   },
+   "title": "Seven Ridges",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "seven ridges, misty mountain layers at dawn, atmospheric perspective, ink wash",
+   "desc": "Seven noise octaves, seven ridges, one morning."
+  },
+  {
+   "id": "iao8ubttg",
+   "t": "floatframe",
+   "a": "assets/demo-iris/iris-05.webp",
+   "x": -10.999999999999998,
+   "y": 1.65,
+   "z": 11.9,
+   "r": 3.141592653589793,
+   "w": 1.76,
+   "ar": 0.8,
+   "o": {
+    "finish": "oak"
+   },
+   "title": "Ash Valley",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "ash valley, ember-coloured mountains in smoke, portrait"
+  },
+  {
+   "id": "seed00r",
+   "t": "canvas",
+   "x": -13.9,
+   "y": 1.75,
+   "z": -10,
+   "r": 1.5708,
+   "w": 3.2,
+   "o": {},
+   "a": "assets/demo-iris/iris-03.webp",
+   "ar": 1.6,
+   "title": "The Last Light",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "the last light, sun setting into a calm sea, long reflection, warm gradient",
+   "desc": "Painted for my grandmother, who always stayed for the last minute of every sunset."
+  },
+  {
+   "id": "seed00s",
+   "t": "consoletv",
+   "a": "assets/demo-iris/iris-loop-tide.mp4",
+   "poster": "assets/demo-iris/iris-loop-tide.poster.webp",
+   "ar": 1.3333,
+   "title": "Tide",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "x": -8,
+   "z": -15.2,
+   "r": 0,
+   "w": 0.62
+  },
+  {
+   "id": "seed00t",
+   "t": "tondo",
+   "x": 6,
+   "y": 1.6,
+   "z": -15.9,
+   "r": 0,
+   "w": 1.7,
+   "o": {},
+   "a": "assets/demo-iris/iris-06.webp",
+   "ar": 1.6,
+   "title": "Cradle Nebula",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "cradle nebula, violet gas cloud with newborn stars, deep space"
+  },
+  {
+   "id": "seed00u",
+   "t": "tondo",
+   "x": 13.9,
+   "y": 1.6,
+   "z": -9,
+   "r": -1.5708,
+   "w": 1.7,
+   "o": {},
+   "a": "assets/demo-iris/iris-08.webp",
+   "ar": 1,
+   "title": "Red Giant",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "red giant, swollen ember star, nebula filaments"
+  },
+  {
+   "id": "seed00v",
+   "t": "tree",
+   "x": -3,
+   "z": -5,
+   "r": 0,
+   "w": 2.8
+  },
+  {
+   "id": "seed00w",
+   "t": "tree",
+   "x": 3.5,
+   "z": 0.5,
+   "r": 1,
+   "w": 2.3,
+   "o": {
+    "leaves": "#b77fc4"
+   }
+  },
+  {
+   "id": "seed00x",
+   "t": "bench",
+   "x": 0.5,
+   "z": -2.2,
+   "r": 0.5,
+   "w": 1.8,
+   "o": {
+    "finish": "walnut"
+   }
+  },
+  {
+   "id": "seed00y",
+   "t": "easel",
+   "x": -2.5,
+   "z": 0.5,
+   "r": 0.8,
+   "w": 0.9,
+   "a": "assets/demo-iris/iris-03.webp",
+   "ar": 1.6,
+   "title": "The Last Light (study)",
+   "tool": "layered noise + watercolour sim",
+   "year": "2026",
+   "prompt": "the last light, sun setting into a calm sea, long reflection, warm gradient",
+   "desc": "Painted for my grandmother, who always stayed for the last minute of every sunset."
+  }
+ ],
+ "music": {
+  "mode": "tracks",
+  "tracks": [
+   {
+    "a": "assets/demo-iris/latent-drift.mp3",
+    "n": "Latent Drift"
+   }
+  ],
+  "loop": "all",
+  "volume": 0.75
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-iris/iris-01.webp"
+}

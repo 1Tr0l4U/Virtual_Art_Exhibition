@@ -1,0 +1,101 @@
+{
+ "uid": "demo-ozzy",
+ "name": "Ozzy Quartz",
+ "bio": "Rule-based geometry: Bauhaus grammars, Voronoi glass and concentric suns.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "0,1"
+ ],
+ "assets": [
+  {
+   "id": "ozzy-01",
+   "path": "assets/demo-ozzy/ozzy-01.webp",
+   "kind": "image",
+   "name": "Composition No. 1",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-02",
+   "path": "assets/demo-ozzy/ozzy-02.webp",
+   "kind": "image",
+   "name": "Composition No. 2",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-03",
+   "path": "assets/demo-ozzy/ozzy-03.webp",
+   "kind": "image",
+   "name": "Composition No. 3",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-04",
+   "path": "assets/demo-ozzy/ozzy-04.webp",
+   "kind": "image",
+   "name": "Cathedral Cells",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-05",
+   "path": "assets/demo-ozzy/ozzy-05.webp",
+   "kind": "image",
+   "name": "Blue Mosaic",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-06",
+   "path": "assets/demo-ozzy/ozzy-06.webp",
+   "kind": "image",
+   "name": "Target Practice",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-07",
+   "path": "assets/demo-ozzy/ozzy-07.webp",
+   "kind": "image",
+   "name": "Survey Lines",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "ozzy-08",
+   "path": "assets/demo-ozzy/ozzy-08.webp",
+   "kind": "image",
+   "name": "Sun Disk",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "gold-knot",
+   "path": "assets/demo-ozzy/gold-knot.glb",
+   "kind": "model",
+   "name": "Gold Knot",
+   "added": "2026-12-05T12:00:00.000Z"
+  }
+ ],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

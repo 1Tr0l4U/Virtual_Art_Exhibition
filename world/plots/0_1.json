@@ -1,0 +1,358 @@
+{
+ "v": 1,
+ "key": "0,1",
+ "owner": "demo-ozzy",
+ "title": "Geometry Club",
+ "desc": "Rule-based pictures: Bauhaus grammars, Voronoi stained glass and concentric suns, around a rotunda with a levitating golden knot.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............aaaa............",
+   "............aaaa............",
+   "............aaaa............",
+   "............aaaa............",
+   "...........bbbbbb...........",
+   ".......ccccbbbbbbdddd.......",
+   ".......ccccbbbbbbdddd.......",
+   ".......ccccbbbbbbdddd.......",
+   ".......ccccbbbbbbdddd.......",
+   "...........bbbbbb...........",
+   "............eeee............",
+   "............eeee............",
+   "............eeee............",
+   "............eeee............",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "North Wing",
+    "wall": "mustard",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "Rotunda",
+    "wall": "white",
+    "floor": "checker",
+    "ceil": 8,
+    "ceiling": "skylight",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "c": {
+    "name": "West Wing",
+    "wall": "red",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "warm",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "d": {
+    "name": "East Wing",
+    "wall": "navy",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "e": {
+    "name": "South Wing",
+    "wall": "white",
+    "floor": "terrazzo",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "e",
+    10,
+    12
+   ],
+   [
+    "e",
+    16,
+    12
+   ],
+   [
+    "s",
+    14,
+    8
+   ],
+   [
+    "s",
+    14,
+    14
+   ],
+   [
+    "s",
+    13,
+    4
+   ],
+   [
+    "s",
+    14,
+    4
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "seed00z",
+   "t": "levitate",
+   "x": 0,
+   "z": -4,
+   "r": 0,
+   "w": 1.3,
+   "a": "assets/demo-ozzy/gold-knot.glb",
+   "title": "Gold Knot",
+   "desc": "A (3,5) torus knot, extruded and gilded.",
+   "tool": "parametric mesh",
+   "year": "2026",
+   "o": {
+    "color": "#ffd23f"
+   }
+  },
+  {
+   "id": "seed010",
+   "t": "sculpture",
+   "x": -3.5,
+   "z": -7.5,
+   "r": 0.7854,
+   "w": 0.85,
+   "o": {
+    "form": "ring",
+    "finish": "marble",
+    "spin": true
+   }
+  },
+  {
+   "id": "seed011",
+   "t": "sculpture",
+   "x": 3.5,
+   "z": -7.5,
+   "r": -0.7854,
+   "w": 0.85,
+   "o": {
+    "form": "cairn",
+    "finish": "black",
+    "spin": false
+   }
+  },
+  {
+   "id": "seed012",
+   "t": "sculpture",
+   "x": -3.5,
+   "z": -0.5,
+   "r": 2.3562,
+   "w": 0.85,
+   "o": {
+    "form": "twist",
+    "finish": "iris",
+    "spin": true
+   }
+  },
+  {
+   "id": "seed013",
+   "t": "sculpture",
+   "x": 3.5,
+   "z": -0.5,
+   "r": -2.3562,
+   "w": 0.85,
+   "o": {
+    "form": "blob",
+    "finish": "chrome",
+    "spin": false
+   }
+  },
+  {
+   "id": "seed014",
+   "t": "walltext",
+   "x": -3.9,
+   "y": 1.7,
+   "z": -14,
+   "r": 1.5708,
+   "w": 3,
+   "o": {
+    "ink": "dark"
+   },
+   "title": "Geometry Club",
+   "desc": "Every picture here is the output of a small rulebook — a grammar for shapes. Ozzy writes the rules; the rules make the art.",
+   "ar": 1.6
+  },
+  {
+   "id": "seed015",
+   "t": "modern",
+   "x": 3.9,
+   "y": 1.6,
+   "z": -15.6,
+   "r": -1.5708,
+   "w": 1.4,
+   "o": {
+    "mat": "white"
+   },
+   "a": "assets/demo-ozzy/ozzy-01.webp",
+   "ar": 0.8,
+   "title": "Composition No. 1",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "composition no. 1, bauhaus grammar, primary colours, circles and bars, poster",
+   "desc": "Generated from a 12-rule shape grammar. Rule 7 is \"never two reds touching\"."
+  },
+  {
+   "id": "seed016",
+   "t": "modern",
+   "x": 3.9,
+   "y": 1.6,
+   "z": -12.24,
+   "r": -1.5708,
+   "w": 1.4,
+   "o": {
+    "mat": "white"
+   },
+   "a": "assets/demo-ozzy/ozzy-02.webp",
+   "ar": 1,
+   "title": "Composition No. 2",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "composition no. 2, bauhaus, quarter circles, cream paper"
+  },
+  {
+   "id": "seed017",
+   "t": "stainedglass",
+   "x": 13.9,
+   "y": 2.1,
+   "z": -4,
+   "r": -1.5708,
+   "w": 1.6,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-04.webp",
+   "ar": 0.8,
+   "title": "Cathedral Cells",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "cathedral cells, voronoi stained glass, gold and ruby, lead lines",
+   "desc": "A cathedral window with no saints — just nearest neighbours."
+  },
+  {
+   "id": "seed018",
+   "t": "stainedglass",
+   "x": 10,
+   "y": 2.1,
+   "z": -7.9,
+   "r": 0,
+   "w": 1.7,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-05.webp",
+   "ar": 1,
+   "title": "Blue Mosaic",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "blue mosaic, seventy voronoi cells in ocean blues, leaded glass"
+  },
+  {
+   "id": "seed019",
+   "t": "triptych",
+   "x": -3.9,
+   "y": 1.6,
+   "z": 6,
+   "r": 1.5708,
+   "w": 3.4,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-03.webp",
+   "ar": 1.6,
+   "title": "Composition No. 3",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "composition no. 3, wide bauhaus frieze, rhythm of semicircles"
+  },
+  {
+   "id": "seed01a",
+   "t": "hexagon",
+   "x": 3.9,
+   "y": 1.6,
+   "z": 6,
+   "r": -1.5708,
+   "w": 1.5,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-07.webp",
+   "ar": 0.8,
+   "title": "Survey Lines",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "survey lines, topographic contour map, mint and teal, cartography"
+  },
+  {
+   "id": "seed01b",
+   "t": "tondo",
+   "x": -13.9,
+   "y": 1.6,
+   "z": -4,
+   "r": 1.5708,
+   "w": 1.7,
+   "o": {
+    "finish": "gold"
+   },
+   "a": "assets/demo-ozzy/ozzy-08.webp",
+   "ar": 1,
+   "title": "Sun Disk",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "sun disk, concentric golden rings, radiant, square"
+  },
+  {
+   "id": "seed01c",
+   "t": "canvas",
+   "x": -10,
+   "y": 1.6,
+   "z": -7.9,
+   "r": 0,
+   "w": 2.8,
+   "o": {},
+   "a": "assets/demo-ozzy/ozzy-06.webp",
+   "ar": 1.6,
+   "title": "Target Practice",
+   "tool": "shape grammar + Voronoi",
+   "year": "2026",
+   "prompt": "target practice, concentric rings in candy colours, op-art, wide"
+  }
+ ],
+ "music": {
+  "mode": "off",
+  "tracks": [],
+  "loop": "all",
+  "volume": 0.8
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-ozzy/ozzy-01.webp"
+}

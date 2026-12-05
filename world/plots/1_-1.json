@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "key": "1,-1",
+ "owner": "demo-sol",
+ "title": "Living Systems",
+ "desc": "Images that grew: reaction-diffusion corals, particle winds, maps of imaginary mountains. Four rooms in a row, from cell to landscape.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "..aaaaaabbbbbbccccccdddddd..",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "I · Cells",
+    "wall": "white",
+    "floor": "concrete",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "II · Currents",
+    "wall": "navy",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "c": {
+    "name": "III · Ground",
+    "wall": "terracotta",
+    "floor": "stone",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "gallery",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "d": {
+    "name": "IV · Garden",
+    "wall": "charcoal",
+    "floor": "oak",
+    "ceil": 4.5,
+    "ceiling": "panels",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "e",
+    7,
+    14
+   ],
+   [
+    "e",
+    13,
+    14
+   ],
+   [
+    "e",
+    19,
+    14
+   ],
+   [
+    "e",
+    1,
+    13
+   ],
+   [
+    "e",
+    1,
+    14
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "seed01d",
+   "t": "walltext",
+   "x": -18,
+   "y": 1.7,
+   "z": -5.9,
+   "r": 0,
+   "w": 2.6,
+   "o": {
+    "ink": "dark"
+   },
+   "title": "Living Systems",
+   "desc": "Sol Ferreira does not draw. Sol sets up a tiny universe — two chemicals, ten thousand particles, one height map — and waits.",
+   "ar": 1.6
+  },
+  {
+   "id": "seed01e",
+   "t": "canvas",
+   "x": -18,
+   "y": 1.6,
+   "z": 5.9,
+   "r": 3.1416,
+   "w": 2.2,
+   "o": {},
+   "a": "assets/demo-sol/sol-01.webp",
+   "ar": 1,
+   "title": "Coral Logic",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "coral logic, gray-scott reaction-diffusion, coral growth, ocean palette",
+   "desc": "Two virtual chemicals, one rule, 7,000 steps. The coral grew itself."
+  },
+  {
+   "id": "seed01f",
+   "t": "acrylic",
+   "x": -12.1,
+   "y": 1.6,
+   "z": -3,
+   "r": -1.5708,
+   "w": 1.4,
+   "o": {},
+   "a": "assets/demo-sol/sol-02.webp",
+   "ar": 0.8,
+   "title": "Mitosis",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "mitosis, reaction-diffusion spots dividing, ember palette, portrait"
+  },
+  {
+   "id": "seed01g",
+   "t": "lightbox",
+   "x": -6,
+   "y": 1.6,
+   "z": -5.9,
+   "r": 0,
+   "w": 1.5,
+   "o": {},
+   "a": "assets/demo-sol/sol-04.webp",
+   "ar": 0.8,
+   "title": "Night Currents",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "night currents, flow field on near-black, ocean blue threads"
+  },
+  {
+   "id": "seed01h",
+   "t": "floatframe",
+   "x": -6,
+   "y": 1.6,
+   "z": 5.9,
+   "r": 3.1416,
+   "w": 2.6,
+   "o": {},
+   "a": "assets/demo-sol/sol-03.webp",
+   "ar": 1.6,
+   "title": "Wind Study",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "wind study, ten thousand particles following a flow field, dusk"
+  },
+  {
+   "id": "seed01i",
+   "t": "floorinlay",
+   "x": 6,
+   "z": 0,
+   "r": 0,
+   "w": 4.5,
+   "a": "assets/demo-sol/sol-06.webp",
+   "ar": 1.6,
+   "title": "Elevation",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "elevation, golden topographic map, contour lines, wide",
+   "desc": "A landscape that only exists as a map."
+  },
+  {
+   "id": "seed01j",
+   "t": "whiteframe",
+   "x": 6,
+   "y": 1.6,
+   "z": -5.9,
+   "r": 0,
+   "w": 1.7,
+   "o": {},
+   "a": "assets/demo-sol/sol-05.webp",
+   "ar": 1,
+   "title": "Lichen",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "lichen, reaction-diffusion labyrinth, mint and moss"
+  },
+  {
+   "id": "seed01k",
+   "t": "pinned",
+   "x": 23.9,
+   "y": 1.6,
+   "z": 0,
+   "r": -1.5708,
+   "w": 1.3,
+   "o": {},
+   "a": "assets/demo-sol/sol-07.webp",
+   "ar": 1,
+   "title": "Silk Road",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "silk road, flow field threads on cream silk, candy colours"
+  },
+  {
+   "id": "seed01l",
+   "t": "shadowbox",
+   "x": 18,
+   "y": 1.6,
+   "z": -5.9,
+   "r": 0,
+   "w": 1.2,
+   "o": {},
+   "a": "assets/demo-sol/sol-08.webp",
+   "ar": 0.8,
+   "title": "Turing Garden",
+   "tool": "Gray-Scott simulation",
+   "year": "2026",
+   "prompt": "turing garden, reaction-diffusion stripes and spots, violet",
+   "desc": "Named after the paper that started it all (1952)."
+  },
+  {
+   "id": "seed01m",
+   "t": "phone",
+   "x": 16,
+   "z": 0,
+   "r": -1.3258,
+   "w": 0.8,
+   "a": "assets/demo-sol/sol-loop-rise.mp4",
+   "poster": "assets/demo-sol/sol-loop-rise.poster.webp",
+   "ar": 0.5625,
+   "title": "Rise",
+   "tool": "Gray-Scott simulation",
+   "year": "2026"
+  },
+  {
+   "id": "seed01n",
+   "t": "plinth",
+   "x": 20,
+   "z": 0,
+   "r": -1.4464,
+   "w": 0.7,
+   "a": "assets/demo-sol/latent-bloom.glb",
+   "title": "Latent Bloom",
+   "desc": "A flower grown from a sphere by displacing it with its own curvature.",
+   "tool": "parametric mesh",
+   "year": "2026",
+   "o": {
+    "finish": "concrete",
+    "spin": true
+   }
+  }
+ ],
+ "music": {
+  "mode": "off",
+  "tracks": [],
+  "loop": "all",
+  "volume": 0.8
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-sol/sol-01.webp"
+}

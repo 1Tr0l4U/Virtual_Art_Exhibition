@@ -1,0 +1,114 @@
+{
+ "uid": "demo-kai",
+ "name": "Kai Mori",
+ "bio": "Synthwave sunsets, corrupted signals and fractal dreams from the edge of the CRT era.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "-1,0"
+ ],
+ "assets": [
+  {
+   "id": "kai-01",
+   "path": "assets/demo-kai/kai-01.webp",
+   "kind": "image",
+   "name": "Neon Arrival",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-02",
+   "path": "assets/demo-kai/kai-02.webp",
+   "kind": "image",
+   "name": "Signal Decay",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-03",
+   "path": "assets/demo-kai/kai-03.webp",
+   "kind": "image",
+   "name": "Infinite Maze",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-04",
+   "path": "assets/demo-kai/kai-04.webp",
+   "kind": "image",
+   "name": "Julia, Dreaming",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-05",
+   "path": "assets/demo-kai/kai-05.webp",
+   "kind": "image",
+   "name": "Corrupted Sea",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-06",
+   "path": "assets/demo-kai/kai-06.webp",
+   "kind": "image",
+   "name": "Interference",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-07",
+   "path": "assets/demo-kai/kai-07.webp",
+   "kind": "image",
+   "name": "Vertical Sunset",
+   "w": 900,
+   "h": 1800,
+   "ar": 0.5,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-08",
+   "path": "assets/demo-kai/kai-08.webp",
+   "kind": "image",
+   "name": "Fire Set",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "kai-loop-grid",
+   "path": "assets/demo-kai/kai-loop-grid.mp4",
+   "kind": "video",
+   "name": "Grid Runner (loop)",
+   "w": 640,
+   "h": 360,
+   "ar": 1.7778,
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "dur": 6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "neon-arcade",
+   "path": "assets/demo-kai/neon-arcade.mp3",
+   "kind": "audio",
+   "name": "Neon Arcade",
+   "dur": 64,
+   "added": "2026-12-05T12:00:00.000Z"
+  }
+ ],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

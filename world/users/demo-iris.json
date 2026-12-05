@@ -1,0 +1,114 @@
+{
+ "uid": "demo-iris",
+ "name": "Iris Vale",
+ "bio": "Generative landscapes and watercolour weather. Quiet pictures for loud times.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "0,-1"
+ ],
+ "assets": [
+  {
+   "id": "iris-01",
+   "path": "assets/demo-iris/iris-01.webp",
+   "kind": "image",
+   "name": "Seven Ridges",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-02",
+   "path": "assets/demo-iris/iris-02.webp",
+   "kind": "image",
+   "name": "Petal Weather",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-03",
+   "path": "assets/demo-iris/iris-03.webp",
+   "kind": "image",
+   "name": "The Last Light",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-04",
+   "path": "assets/demo-iris/iris-04.webp",
+   "kind": "image",
+   "name": "Spring Ghosts",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-05",
+   "path": "assets/demo-iris/iris-05.webp",
+   "kind": "image",
+   "name": "Ash Valley",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-06",
+   "path": "assets/demo-iris/iris-06.webp",
+   "kind": "image",
+   "name": "Cradle Nebula",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-07",
+   "path": "assets/demo-iris/iris-07.webp",
+   "kind": "image",
+   "name": "Scroll of Mist",
+   "w": 900,
+   "h": 1800,
+   "ar": 0.5,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-08",
+   "path": "assets/demo-iris/iris-08.webp",
+   "kind": "image",
+   "name": "Red Giant",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "iris-loop-tide",
+   "path": "assets/demo-iris/iris-loop-tide.mp4",
+   "kind": "video",
+   "name": "Tide (loop)",
+   "w": 640,
+   "h": 480,
+   "ar": 1.3333,
+   "poster": "assets/demo-iris/iris-loop-tide.poster.webp",
+   "dur": 7,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "latent-drift",
+   "path": "assets/demo-iris/latent-drift.mp3",
+   "kind": "audio",
+   "name": "Latent Drift",
+   "dur": 96,
+   "added": "2026-12-05T12:00:00.000Z"
+  }
+ ],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

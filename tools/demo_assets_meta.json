@@ -1,0 +1,242 @@
+{
+ "assets/demo-nova/nova-01.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Liquid Dusk",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-02.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Tidal Memory",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-03.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Ember Bloom",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-04.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Violet Static",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-05.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Mint Currents",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-06.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Gilded Fluid",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-07.webp": {
+  "w": 900,
+  "h": 1800,
+  "title": "Candy Cascade",
+  "artist": "demo-nova"
+ },
+ "assets/demo-nova/nova-08.webp": {
+  "w": 2000,
+  "h": 800,
+  "title": "Long Horizon",
+  "artist": "demo-nova"
+ },
+ "assets/demo-kai/kai-01.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Neon Arrival",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-02.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Signal Decay",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-03.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Infinite Maze",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-04.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Julia, Dreaming",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-05.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Corrupted Sea",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-06.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Interference",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-07.webp": {
+  "w": 900,
+  "h": 1800,
+  "title": "Vertical Sunset",
+  "artist": "demo-kai"
+ },
+ "assets/demo-kai/kai-08.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Fire Set",
+  "artist": "demo-kai"
+ },
+ "assets/demo-iris/iris-01.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Seven Ridges",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-02.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Petal Weather",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-03.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "The Last Light",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-04.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Spring Ghosts",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-05.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Ash Valley",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-06.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Cradle Nebula",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-07.webp": {
+  "w": 900,
+  "h": 1800,
+  "title": "Scroll of Mist",
+  "artist": "demo-iris"
+ },
+ "assets/demo-iris/iris-08.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Red Giant",
+  "artist": "demo-iris"
+ },
+ "assets/demo-ozzy/ozzy-01.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Composition No. 1",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-02.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Composition No. 2",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-03.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Composition No. 3",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-04.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Cathedral Cells",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-05.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Blue Mosaic",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-06.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Target Practice",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-07.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Survey Lines",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-ozzy/ozzy-08.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Sun Disk",
+  "artist": "demo-ozzy"
+ },
+ "assets/demo-sol/sol-01.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Coral Logic",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-02.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Mitosis",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-03.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Wind Study",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-04.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Night Currents",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-05.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Lichen",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-06.webp": {
+  "w": 1600,
+  "h": 1000,
+  "title": "Elevation",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-07.webp": {
+  "w": 1200,
+  "h": 1200,
+  "title": "Silk Road",
+  "artist": "demo-sol"
+ },
+ "assets/demo-sol/sol-08.webp": {
+  "w": 1200,
+  "h": 1500,
+  "title": "Turing Garden",
+  "artist": "demo-sol"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "updated": "2026-12-05T12:00:00.000Z",
+ "plots": {
+  "1,0": {
+   "owner": "demo-nova",
+   "title": "Liquid Light",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPh/AID/BwD4fwCA//8B+P8fgP//Afj/H4D//wH4/x+A/wcA+H8AgP8HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-nova/nova-06.webp",
+   "n": 18,
+   "updated": "2026-12-05T12:00:00.000Z"
+  },
+  "-1,0": {
+   "owner": "demo-kai",
+   "title": "Signal / Noise",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+BwDgfwAA/gcA4H8AAP4HAOB/AAD+BwDgfwAA/gcA4H8AAP4HAOB/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-kai/kai-01.webp",
+   "n": 14,
+   "updated": "2026-12-05T12:00:00.000Z"
+  },
+  "0,-1": {
+   "owner": "demo-iris",
+   "title": "Weather of Memory",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAgP8fAPj/AYD/HwA4wAGAAxwAOMABgAMcADjAAYADHAA4wAGAAxwA+P8BgP8fAPj/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-iris/iris-01.webp",
+   "n": 14,
+   "updated": "2026-12-05T12:00:00.000Z"
+  },
+  "0,1": {
+   "owner": "demo-ozzy",
+   "title": "Geometry Club",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAA8AAPAAAAAPAADwAACAHwCA/x8A+P8BgP8fAPj/AQD4AQAADwAA8AAAAA8AAPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-ozzy/ozzy-01.webp",
+   "n": 14,
+   "updated": "2026-12-05T12:00:00.000Z"
+  },
+  "1,-1": {
+   "owner": "demo-sol",
+   "title": "Living Systems",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA//8//P//w///P/z//8P//z/8//8DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-sol/sol-01.webp",
+   "n": 11,
+   "updated": "2026-12-05T12:00:00.000Z"
+  },
+  "-1,1": {
+   "owner": "demo-curators",
+   "title": "Open Call: Group Show",
+   "fp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAfAAD4AQCAHwDg/38A/v8H4P9/AP7/B+D/fwD+/wfg/38A/v8H4P9/AP7/B+D/fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+   "cover": "assets/demo-kai/kai-03.webp",
+   "n": 29,
+   "updated": "2026-12-05T12:00:00.000Z"
+  }
+ },
+ "users": {
+  "demo-nova": {
+   "name": "Nova Lumen",
+   "avatar": null
+  },
+  "demo-kai": {
+   "name": "Kai Mori",
+   "avatar": null
+  },
+  "demo-iris": {
+   "name": "Iris Vale",
+   "avatar": null
+  },
+  "demo-ozzy": {
+   "name": "Ozzy Quartz",
+   "avatar": null
+  },
+  "demo-sol": {
+   "name": "Sol Ferreira",
+   "avatar": null
+  },
+  "demo-curators": {
+   "name": "The Curators",
+   "avatar": null
+  }
+ }
+}

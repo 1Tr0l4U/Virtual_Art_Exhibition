@@ -1,0 +1,468 @@
+{
+ "v": 1,
+ "key": "-1,0",
+ "owner": "demo-kai",
+ "title": "Signal / Noise",
+ "desc": "A dark arcade of synthwave sunsets, corrupted signals and fractals. Follow the neon — the Screen Room has a working arcade machine.",
+ "layout": {
+  "cells": [
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   ".........aaaaabbccc.........",
+   ".........aaaaabbccc.........",
+   ".........aaaaabbccc.........",
+   ".........aaaaabbccc.........",
+   ".........ddeeebbfff.........",
+   ".........ddeeebbfff.........",
+   ".........ddeeebbfff.........",
+   ".........ddeeebbfff.........",
+   ".........ddggghhhhh.........",
+   ".........ddggghhhhh.........",
+   ".........ddggghhhhh.........",
+   ".........ddggghhhhh.........",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................",
+   "............................"
+  ],
+  "rooms": {
+   "a": {
+    "name": "Projection Room",
+    "wall": "black",
+    "floor": "carpet",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dark",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "b": {
+    "name": "Passage",
+    "wall": "black",
+    "floor": "black",
+    "ceil": 4.5,
+    "ceiling": "plain",
+    "light": "dark",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "c": {
+    "name": "Black Box I",
+    "wall": "black",
+    "floor": "black",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dark",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "d": {
+    "name": "Exit Corridor",
+    "wall": "charcoal",
+    "floor": "concrete",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "e": {
+    "name": "Screen Room",
+    "wall": "navy",
+    "floor": "bluecarpet",
+    "ceil": 4.5,
+    "ceiling": "neon",
+    "light": "neon",
+    "music": {
+     "mode": "tracks",
+     "tracks": [
+      {
+       "a": "assets/demo-kai/neon-arcade.mp3",
+       "n": "Neon Arcade"
+      }
+     ],
+     "loop": "one",
+     "volume": 0.7
+    }
+   },
+   "f": {
+    "name": "Neon Cell",
+    "wall": "black",
+    "floor": "black",
+    "ceil": 4.5,
+    "ceiling": "neon",
+    "light": "neon",
+    "music": {
+     "mode": "tracks",
+     "tracks": [
+      {
+       "a": "assets/demo-kai/neon-arcade.mp3",
+       "n": "Neon Arcade"
+      }
+     ],
+     "loop": "one",
+     "volume": 0.7
+    }
+   },
+   "g": {
+    "name": "Red Room",
+    "wall": "red",
+    "floor": "carpet",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   },
+   "h": {
+    "name": "Black Box II",
+    "wall": "charcoal",
+    "floor": "black",
+    "ceil": 4.5,
+    "ceiling": "track",
+    "light": "dramatic",
+    "music": {
+     "mode": "inherit"
+    }
+   }
+  },
+  "doors": [
+   [
+    "s",
+    17,
+    11
+   ],
+   [
+    "s",
+    17,
+    15
+   ],
+   [
+    "s",
+    14,
+    15
+   ],
+   [
+    "s",
+    12,
+    11
+   ],
+   [
+    "s",
+    12,
+    15
+   ],
+   [
+    "s",
+    9,
+    11
+   ],
+   [
+    "e",
+    15,
+    10
+   ],
+   [
+    "e",
+    15,
+    14
+   ],
+   [
+    "e",
+    13,
+    10
+   ],
+   [
+    "e",
+    13,
+    14
+   ],
+   [
+    "e",
+    13,
+    18
+   ],
+   [
+    "e",
+    10,
+    14
+   ],
+   [
+    "e",
+    10,
+    18
+   ],
+   [
+    "e",
+    18,
+    9
+   ],
+   [
+    "e",
+    18,
+    10
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "seed00b",
+   "t": "lightbox",
+   "x": 7,
+   "y": 1.75,
+   "z": -11.9,
+   "r": 0,
+   "w": 2.6,
+   "o": {},
+   "a": "assets/demo-kai/kai-01.webp",
+   "ar": 1.6,
+   "title": "Neon Arrival",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "neon arrival, retro synthwave sun over a wireframe grid, magenta horizon, 1986",
+   "desc": "The first frame of a music video that never existed."
+  },
+  {
+   "id": "seed00c",
+   "t": "walltext",
+   "x": 4.1,
+   "y": 1.7,
+   "z": -10,
+   "r": 1.5708,
+   "w": 2.6,
+   "o": {
+    "ink": "light",
+    "size": 1
+   },
+   "title": "Signal / Noise",
+   "desc": "Every image in this show began as a clean signal — a sunset, a fractal, a grid — and was pushed until it broke. Kai Mori collects the beautiful wreckage.",
+   "ar": 1.6
+  },
+  {
+   "id": "seed00d",
+   "t": "neon",
+   "x": 9.9,
+   "y": 1.6,
+   "z": 0,
+   "r": -1.5708,
+   "w": 1.5,
+   "o": {
+    "color": "#ff4fd8"
+   },
+   "a": "assets/demo-kai/kai-04.webp",
+   "ar": 0.8,
+   "title": "Julia, Dreaming",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "julia, dreaming — julia set fractal, deep violet glow, c = -0.8 + 0.156i"
+  },
+  {
+   "id": "seed00e",
+   "t": "neon",
+   "x": 4.1,
+   "y": 1.6,
+   "z": -2,
+   "r": 1.5708,
+   "w": 1.6,
+   "o": {
+    "color": "#3fe3ff"
+   },
+   "a": "assets/demo-kai/kai-08.webp",
+   "ar": 1,
+   "title": "Fire Set",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "fire set, julia fractal in ember tones, burning filigree"
+  },
+  {
+   "id": "seed00f",
+   "t": "acrylic",
+   "x": 5,
+   "y": 1.75,
+   "z": 11.9,
+   "r": 3.1416,
+   "w": 1.6,
+   "o": {},
+   "a": "assets/demo-kai/kai-02.webp",
+   "ar": 0.8,
+   "title": "Signal Decay",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "signal decay, datamoshed violet portrait, scanline tearing, chromatic aberration"
+  },
+  {
+   "id": "seed00g",
+   "t": "mosaic",
+   "x": 0.1,
+   "y": 1.6,
+   "z": -3,
+   "r": 1.5708,
+   "w": 2.2,
+   "o": {},
+   "a": "assets/demo-kai/kai-03.webp",
+   "ar": 1,
+   "title": "Infinite Maze",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "infinite maze, truchet tiles in candy colours, endless loop pattern",
+   "desc": "Every tile is a coin flip. The maze has no exit, by design."
+  },
+  {
+   "id": "seed00h",
+   "t": "hexagon",
+   "x": 0.1,
+   "y": 1.6,
+   "z": -10,
+   "r": 1.5708,
+   "w": 1.4,
+   "o": {
+    "glow": true,
+    "color": "#ff4fd8"
+   },
+   "a": "assets/demo-kai/kai-06.webp",
+   "ar": 1,
+   "title": "Interference",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "interference, moiré pattern of concentric rings, pink op-art",
+   "desc": "Two perfect circle grids, slightly out of tune."
+  },
+  {
+   "id": "seed00i",
+   "t": "projection",
+   "x": -5,
+   "y": 2.1,
+   "z": -11.9,
+   "r": 0,
+   "w": 4.2,
+   "o": {},
+   "a": "assets/demo-kai/kai-05.webp",
+   "ar": 1.6,
+   "title": "Corrupted Sea",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "corrupted sea, glitched seascape, pixel sorting, cyan and black"
+  },
+  {
+   "id": "seed00j",
+   "t": "arcade",
+   "a": "assets/demo-kai/kai-loop-grid.mp4",
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "ar": 1.7778,
+   "title": "Grid Runner",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "x": -5.3,
+   "z": -3,
+   "r": 1.5708,
+   "w": 0.5,
+   "o": {
+    "color": "#ff4fd8"
+   }
+  },
+  {
+   "id": "seed00k",
+   "t": "crt",
+   "a": "assets/demo-kai/kai-loop-grid.mp4",
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "ar": 1.7778,
+   "title": "Grid Runner (CRT cut)",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "x": -5.3,
+   "z": -2,
+   "r": 1.5708,
+   "w": 0.55,
+   "o": {
+    "antenna": true
+   }
+  },
+  {
+   "id": "seed00l",
+   "t": "retropc",
+   "a": "assets/demo-kai/kai-loop-grid.mp4",
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "ar": 1.7778,
+   "title": "Grid Runner (1989 build)",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "x": -5.3,
+   "z": -1,
+   "r": 1.5708,
+   "w": 0.42
+  },
+  {
+   "id": "seed00m",
+   "t": "neonscreen",
+   "x": -5.9,
+   "y": 1.9,
+   "z": 3,
+   "r": 1.5708,
+   "w": 1,
+   "o": {
+    "color": "#3fe3ff"
+   },
+   "a": "assets/demo-kai/kai-loop-grid.mp4",
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "ar": 1.7778,
+   "title": "Grid Runner (neon cut)",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026"
+  },
+  {
+   "id": "seed00n",
+   "t": "lightbox",
+   "x": -3,
+   "y": 2,
+   "z": 11.9,
+   "r": 3.1416,
+   "w": 1.3,
+   "o": {},
+   "a": "assets/demo-kai/kai-07.webp",
+   "ar": 0.5,
+   "title": "Vertical Sunset",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "prompt": "vertical sunset, synthwave sun for a phone screen, tall format"
+  },
+  {
+   "id": "seed00o",
+   "t": "videowall",
+   "a": "assets/demo-kai/kai-loop-grid.mp4",
+   "poster": "assets/demo-kai/kai-loop-grid.poster.webp",
+   "ar": 1.7778,
+   "title": "Grid Runner",
+   "tool": "Python + NumPy, glitch pipeline",
+   "year": "2026",
+   "x": -9.9,
+   "z": 4,
+   "r": 1.5708,
+   "y": 2,
+   "w": 4
+  }
+ ],
+ "music": {
+  "mode": "off",
+  "tracks": [],
+  "loop": "all",
+  "volume": 0.8
+ },
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z",
+ "cover": "assets/demo-kai/kai-01.webp"
+}

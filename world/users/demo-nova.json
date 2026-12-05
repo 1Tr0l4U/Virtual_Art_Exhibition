@@ -1,0 +1,106 @@
+{
+ "uid": "demo-nova",
+ "name": "Nova Lumen",
+ "bio": "Paints with noise. Domain-warped fields poured like ink, frozen at the moment they look alive.",
+ "link": "",
+ "avatar": null,
+ "plots": [
+  "1,0"
+ ],
+ "assets": [
+  {
+   "id": "nova-01",
+   "path": "assets/demo-nova/nova-01.webp",
+   "kind": "image",
+   "name": "Liquid Dusk",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-02",
+   "path": "assets/demo-nova/nova-02.webp",
+   "kind": "image",
+   "name": "Tidal Memory",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-03",
+   "path": "assets/demo-nova/nova-03.webp",
+   "kind": "image",
+   "name": "Ember Bloom",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-04",
+   "path": "assets/demo-nova/nova-04.webp",
+   "kind": "image",
+   "name": "Violet Static",
+   "w": 1200,
+   "h": 1500,
+   "ar": 0.8,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-05",
+   "path": "assets/demo-nova/nova-05.webp",
+   "kind": "image",
+   "name": "Mint Currents",
+   "w": 1600,
+   "h": 1000,
+   "ar": 1.6,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-06",
+   "path": "assets/demo-nova/nova-06.webp",
+   "kind": "image",
+   "name": "Gilded Fluid",
+   "w": 1200,
+   "h": 1200,
+   "ar": 1,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-07",
+   "path": "assets/demo-nova/nova-07.webp",
+   "kind": "image",
+   "name": "Candy Cascade",
+   "w": 900,
+   "h": 1800,
+   "ar": 0.5,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-08",
+   "path": "assets/demo-nova/nova-08.webp",
+   "kind": "image",
+   "name": "Long Horizon",
+   "w": 2000,
+   "h": 800,
+   "ar": 2.5,
+   "added": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "nova-loop-flow",
+   "path": "assets/demo-nova/nova-loop-flow.mp4",
+   "kind": "video",
+   "name": "Flow (loop)",
+   "w": 640,
+   "h": 360,
+   "ar": 1.7778,
+   "poster": "assets/demo-nova/nova-loop-flow.poster.webp",
+   "dur": 7,
+   "added": "2026-12-05T12:00:00.000Z"
+  }
+ ],
+ "created": "2026-12-05T12:00:00.000Z",
+ "updated": "2026-12-05T12:00:00.000Z"
+}

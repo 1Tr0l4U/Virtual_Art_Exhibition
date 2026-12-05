@@ -1,0 +1,26 @@
+# Latent Halls publishing server — Cloudflare Worker
+# Deploy:  npx wrangler deploy        (see ../SETUP.md for the full walkthrough)
+name = "latent-halls"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# owner/name of the GitHub repository that holds index.html + world/ + assets/
+GITHUB_REPO = "1Tr0l4U/Virtual_Art_Exhibition"
+MAIN_BRANCH = "main"          # what GitHub Pages serves (the live museum)
+STAGING_BRANCH = "staging"    # where artists' unreviewed changes go (created automatically)
+# Comma-separated origins allowed to call the API and to receive sign-in redirects.
+ALLOWED_ORIGINS = "https://1tr0l4u.github.io,http://localhost:8765"
+# Comma-separated user ids that can review & publish. Sign in once, open your profile in the app
+# to see your id (looks like discord-123456789012345678 or google-1098765432109876543).
+ADMINS = ""
+MAX_UPLOAD_MB = "20"
+MAX_PLOTS_PER_USER = "2"
+
+# Secrets — set with `npx wrangler secret put NAME` (never commit them):
+#   GITHUB_TOKEN           fine-grained token, this repo only, "Contents: Read and write"
+#   SESSION_SECRET         any long random string (e.g. `openssl rand -hex 32`)
+#   DISCORD_CLIENT_ID      } from https://discord.com/developers/applications (OAuth2)
+#   DISCORD_CLIENT_SECRET  }
+#   GOOGLE_CLIENT_ID       } from https://console.cloud.google.com/apis/credentials (OAuth client, Web)
+#   GOOGLE_CLIENT_SECRET   }
